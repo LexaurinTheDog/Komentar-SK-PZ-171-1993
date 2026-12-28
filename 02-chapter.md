@@ -128,6 +128,11 @@ Ustanovenie otvára tretí oddiel venovaný najintenzívnejším zásahovým ná
 
 Ustanovenie zavádza legálnu definíciu operatívno-pátracej činnosti ako komplexného systému spravidla utajených spravodajských opatrení, čím ju pojmovo odlišuje od bežnej, transparentnej výkonnej policajnej činnosti — utajenosť je tu pojmovým znakom, nie výnimkou. Účelový výpočet v odseku 1 je pomerne široký a zahŕňa nielen represívnu zložku (odhaľovanie a dokumentovanie trestnej činnosti, zisťovanie páchateľov), ale aj preventívnu zložku (predchádzanie, zamedzovanie), ochrannú zložku (ochrana určených osôb, strážených a technicky chránených objektov, ohrozeného a chráneného svedka) a napokon aj zložku spojenú s kontrolou štátnych hraníc a pátraním po osobách a veciach. Odsek 2 zveruje výkon tejto činnosti výlučne na to určeným službám Policajného zboru, teda nie je to všeobecné oprávnenie každého policajta — ide o špecializovanú, organizačne oddelenú zložku (typicky útvary kriminálnej polície a spravodajské zložky), čo zodpovedá citlivosti a osobitnému know-how, ktoré si operatívno-pátracia činnosť vyžaduje, ako aj potrebe prísnejšej vnútornej kontroly nad jej výkonom.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sži/19/2013](https://www.nsud.sk/data/att/6f6/621876.ad6a70.pdf) — 25. 11. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sži-19-2013.md)
+  > „Informácia žiadaná žalobcom podľa zákona o slobode informácií v tomto prípade je operatívny spis Úradu boja proti korupcii. Okrem toho, že ide o systém utajených opatrení podľa § 38a zákona č. 171/1993 Z.z., poskytnutie požadovaných informácií by s ohľadom na ustanovenie § 14 ods. 2 zákona č. 211/2000 Z.z. prekročilo rámec povinností ustanovený zákonom povinnej osobe sprístupňovať informácie.“
+
 ### § 39
 
 > Prostriedky operatívno-pátracej činnosti
@@ -139,6 +144,11 @@ Ustanovenie zavádza legálnu definíciu operatívno-pátracej činnosti ako kom
 > (3) Monitorovaním osôb a vecí sa na účely tohto zákona rozumie spracúvanie informácií o osobách a veciach podľa osobitného predpisu,18ac) ktoré získali útvary Policajného zboru pri plnení svojich úloh.
 
 Toto ustanovenie taxatívne vymenúva jednotlivé prostriedky, ktorými sa operatívno-pátracia činnosť definovaná v § 38a fakticky realizuje — od sledovania a monitorovania osôb a vecí cez kontrolovanú dodávku (umožňujúcu napríklad prevoz nelegálnej zásielky drog pod kontrolou polície s cieľom odhaliť celý distribučný reťazec) až po kriminálne spravodajstvo, krycie doklady, nástrahovú a zabezpečovaciu techniku, využívanie spolupracujúcich osôb, objekty používané pod legendou a predstieraný prevod veci. Odsek 2 vymedzuje účelové hranice použitia týchto prostriedkov — na rozdiel od informačno-technických prostriedkov podľa § 36, ktoré sú viazané na taxatívny okruh závažných trestných činov, tu zákon používa širšiu formuláciu „úmyselné trestné činy" bez kvalifikačnej hranice trestnej sadzby, čo pri niektorých z týchto prostriedkov (napríklad bežné sledovanie) zodpovedá ich menej invazívnej povahe v porovnaní s odpočúvaním. Osobitne významné je prepojenie s bezpečnostnými previerkami v závere odseku 2 — prostriedky operatívno-pátracej činnosti možno použiť aj v súvislosti s kriminálnym spravodajstvom pri vykonávaní bezpečnostnej previerky, čo reflektuje úlohu Policajného zboru pri preverovaní osôb uchádzajúcich sa o prístup k utajovaným skutočnostiam. Odsek 3 dopĺňa legálnu definíciu monitorovania osôb a vecí ako spracúvania informácií získaných útvarmi Policajného zboru pri plnení úloh, čím ho odlišuje od aktívneho sledovania — ide skôr o následné vyhodnocovanie už zhromaždených informácií.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Tdo/54/2018](https://www.nsud.sk/data/att/ef1/521673.874ef0.pdf) — 13. 8. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Tdo-54-2018.md)
+  > „K námietke údajného nezákonného sledovania osoby obvineného, dovolací súd dodáva, že sledovanie osôb a vecí (§ 39 zákona č. 171/1993 Z. z.) ako jedného zo prostriedkov operatívno-pátracej činnosti slúžiacej popri inom aj účelu predchádzania, zamedzovania a zisťovania páchateľov trestnej činnosti (§38a zákona č. 171/1993 Z. z.), je legálnym a legitímnym prostriedkom vybraných služieb policajného zboru, ktorý je príslušná služba oprávnená použiť aj pri odhaľovaní úmyselných trestných činov a ich páchateľov (§ 39 ods. 2 zákona č. 171/1993 Z. z.)“
 
 ### § 39a
 
@@ -413,6 +423,12 @@ Ustanovenie demonštruje princíp odstupňovanej intenzity v čistej podobe — 
 > (3) Policajt je oprávnený použiť spútavací opasok na účely uvedené v odsekoch 1 a 2, ak je podozrenie, že použitie pút môže byť neúčinné.
 
 Ustanovenie upravuje použitie pút ako typického prostriedku obmedzenia pohybu, ktorý na rozdiel od hmatov a chvatov nemá povahu okamžitého fyzického zásahu, ale trvalejšieho obmedzenia. Kľúčovým prvkom podmienenosti je opäť aktívny odpor, napadnutie inej osoby alebo policajta, prípadne poškodzovanie majetku, a to spravidla až po márnej výzve na upustenie od takého konania (písmená a) a e) — výnimkou sú situácie, kde je použitie pút odôvodnené inak, konkrétne obava z úteku pri vykonávaní úkonov s osobami už obmedzenými na slobode (písmeno c) a policajné prevozy cudzincov cez územie Slovenskej republiky (písmeno d), kde ide skôr o preventívne, nie reaktívne použitie. Osobitne významné je zaradenie osoby, ktorá má byť na základe rozhodnutia lekára umiestnená v zdravotníckom zariadení (písmeno e) — ide o situácie nedobrovoľnej hospitalizácie (napríklad pri psychiatrickom ochorení ohrozujúcom život alebo zdravie), kde asistencia polície a prípadné použitie pút slúži na ochranu samotnej osoby aj okolia, nie na represiu. Odsek 2 umožňuje aj pripútanie k vhodnému predmetu, čo je intenzívnejší zásah, výslovne časovo obmedzený len na trvanie dôvodov podľa odseku 1 — teda nie je prípustné ponechať osobu pripútanú dlhšie, než trvá bezprostredné riziko. Odsek 3 zavádza spútavací opasok ako alternatívu k putám pre prípady, keď je podozrenie, že putá by mohli byť neúčinné (napríklad pri mimoriadne agresívnej alebo fyzicky mimoriadne zdatnej osobe), čím sa demonštruje, že zákon poskytuje policajtovi paletu nástrojov odstupňovaných aj podľa ich technickej účinnosti, nielen podľa intenzity zásahu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Asan/10/2021](https://obcan.justice.sk/content/public/item/4b356a0e-ca4c-4c74-8a11-de85f94b3b95) — 26. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Asan-10-2021.md)
+  > „Skutočnosť, že sťažovateľ mohol totožnosť oboch svedkýň zistiť aj bez ich predvedenia, neguje dôvodnosť použitia pút. Použitie pút bolo neadekvátne najmä vzhľadom na skutočnosť, že pri predmetnom služobnom zákroku svedkyne nekládli aktívny odpor ani nenapádali sťažovateľa alebo iné osoby, ani nepoškodzovali majetok. Navyše ich sťažovateľ predtým ani márne nevyzýval, aby od prípadného protiprávneho konania upustili, čo je nevyhnutnou podmienkou na to, aby policajt mohol využiť oprávnenie použiť pri služobnom zákroku voči určitej osobe putá“
+  *Poznámka:* Kasačný súd sa s týmto právnym posúdením správneho súdu výslovne stotožnil.
 
 ### § 52a
 

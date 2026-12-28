@@ -1,0 +1,26 @@
+# Judikatúra citovaná v komentári (PZ-171-1993)
+
+Tento priečinok obsahuje rozhodnutia citované v komentári — 14 rozhodnutí, 15 citácií pri 13 z 135 komentovaných ustanovení.
+
+**Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
+
+| Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
+|---|---|---|---|---|---|
+| NS SR | [1Sžd/23/2012](NS-SR-1Sžd-23-2012.md) | 13. 8. 2013 | rozsudok | § 21 | [NS-SR-1Sžd-23-2012.md](NS-SR-1Sžd-23-2012.md) |
+| NS SR | [1Sžd/36/2012](NS-SR-1Sžd-36-2012.md) | 10. 12. 2013 | rozsudok | § 23 | [NS-SR-1Sžd-36-2012.md](NS-SR-1Sžd-36-2012.md) |
+| NS SR | [1Tdo/69/2023](NS-SR-1Tdo-69-2023.md) | 25. 9. 2024 | uznesenie | § 4; § 6 | [NS-SR-1Tdo-69-2023.md](NS-SR-1Tdo-69-2023.md) |
+| NS SR | [2Tdo/42/2018](NS-SR-2Tdo-42-2018.md) | 10. 9. 2019 | uznesenie | § 80 | [NS-SR-2Tdo-42-2018.md](NS-SR-2Tdo-42-2018.md) |
+| NS SR | [3Cdo/78/2018](NS-SR-3Cdo-78-2018.md) | 28. 3. 2019 | rozsudok | § 1 | [NS-SR-3Cdo-78-2018.md](NS-SR-3Cdo-78-2018.md) |
+| NS SR | [3Sži/19/2013](NS-SR-3Sži-19-2013.md) | 25. 11. 2014 | rozsudok | § 38a | [NS-SR-3Sži-19-2013.md](NS-SR-3Sži-19-2013.md) |
+| NS SR | [3Sžo/5/2016](NS-SR-3Sžo-5-2016.md) | 20. 9. 2017 | rozsudok | § 19 | [NS-SR-3Sžo-5-2016.md](NS-SR-3Sžo-5-2016.md) |
+| NS SR | [3Tdo/23/2018](NS-SR-3Tdo-23-2018.md) | 21. 11. 2018 | uznesenie | § 80 | [NS-SR-3Tdo-23-2018.md](NS-SR-3Tdo-23-2018.md) |
+| NS SR | [4Tdo/26/2019](NS-SR-4Tdo-26-2019.md) | 26. 6. 2019 | uznesenie | § 22 | [NS-SR-4Tdo-26-2019.md](NS-SR-4Tdo-26-2019.md) |
+| NS SR | [4Tdo/54/2018](NS-SR-4Tdo-54-2018.md) | 13. 8. 2019 | uznesenie | § 39 | [NS-SR-4Tdo-54-2018.md](NS-SR-4Tdo-54-2018.md) |
+| NS SR | [6Tdo/57/2016](NS-SR-6Tdo-57-2016.md) | 27. 9. 2017 | uznesenie | § 18 | [NS-SR-6Tdo-57-2016.md](NS-SR-6Tdo-57-2016.md) |
+| NSS SR | [2Svk/51/2022](NSS-SR-2Svk-51-2022.md) | 31. 7. 2024 | uznesenie | § 1 | [NSS-SR-2Svk-51-2022.md](NSS-SR-2Svk-51-2022.md) |
+| NSS SR | [4Stk/5/2021](NSS-SR-4Stk-5-2021.md) | 28. 6. 2022 | rozsudok | § 9 | [NSS-SR-4Stk-5-2021.md](NSS-SR-4Stk-5-2021.md) |
+| NSS SR | [8Asan/10/2021](NSS-SR-8Asan-10-2021.md) | 26. 5. 2026 | rozsudok | § 52 | [NSS-SR-8Asan-10-2021.md](NSS-SR-8Asan-10-2021.md) |
+
+**Ustanovenia bez judikatúry z miestnych zdrojov (93):** § 2, § 3, § 4a, § 5, § 7, § 8, § 11, § 14, § 16, § 17, § 17b, § 20, § 20a, § 24, § 25, § 25a, § 27, § 28, § 29b, § 30, § 31, § 32a, § 33, § 36, § 39b, § 39c, § 40, § 43, § 45, § 46, § 48, § 49, § 49a, § 51, § 52a, § 54, § 55, § 57, § 59, § 61a, § 61b, § 63, § 65, § 66, § 67, § 68, § 68a, § 69, § 69a, § 69b, § 69c, § 69g, § 69ga, § 69gb, § 69gc, § 69gd, § 69ge, § 69gf, § 69h, § 69i, § 69j, § 69k, § 69l, § 69m, § 69n, § 69o, § 70, § 71, § 72, § 72a, § 72b, § 72c, § 74, § 75, § 76a, § 77a, § 77b, § 77c, § 77d, § 77e, § 78, § 81, § 81a, § 81b, § 82, § 82aa, § 82ab, § 82ac, § 82a, § 83, § 83a, § 83b, § 84
+
+Ďalších 29 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.
