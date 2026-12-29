@@ -18,6 +18,11 @@
 
 *Poznámka:* Kasačný súd sa s týmto právnym posúdením správneho súdu výslovne stotožnil.
 
+**K § 51:**
+
+> „Kasačný súd sa stotožňuje s právnym posúdením veci správnym súdom … počas služobného zákroku nekládli aktívny odpor ani sa nesprávali voči sťažovateľovi ani druhému členovi hliadky nebezpečne, čiže kvôli ich správaniu nebolo naliehavo potrebné zaistiť bezpečnosť inej alebo vlastnej osoby pred útokom, zabrániť výtržnosti, ruvačke, úmyselnému poškodzovaniu majetku alebo inému hrubému správaniu.“
+
 ## Citované v komentári
 
 - § 52 — [02-chapter.md](../02-chapter.md)
+- § 51 — [02-chapter.md](../02-chapter.md)

@@ -18,6 +18,13 @@
 >
 > „Takýto úkon teda nepochybne zahŕňa - okrem iných napr. obmedzenie slobody pohybu osôb nachádzajúcich sa v predmetnom člne, čím má kasačný … súd za preukázané, že úkon, ktorý mal sťažovateľ vykonať, spĺňa zákonné vymedzenie pojmu „služobný zákrok“ podľa § 9 ods. 3 zákona č. 171/1993 Z.z.“
 
+**K § 10:**
+
+> „Kasačný súd má za preukázané, že sťažovateľ bol vyslaný k uskutočneniu služobného zákroku, ktorý však z dôvodov zakladajúcich jeho disciplinárnu zodpovednosť, nevykonal.“
+>
+> „Takýto výklad pojmu „služobný zákrok“ indikuje, paradoxne, aj § 10 ods. 1 písm. d/ zákona č. 171/1993 Z.z. … ktoré ustanovenie upravuje možnosť odmietnuť vykonanie služobného zákroku. Ak by mal platiť výklad prezentovaný sťažovateľom v kasačnej sťažnosti, potom by vlastne neexistovala na strane príslušníka PZ (a teda ani na strane sťažovateľa) možnosť odmietnuť vykonanie služobného zákroku. Podľa výkladu sťažovateľa je služobný zákrok služobným zákrokom až jeho dokonaním, resp. vykonaním, čo znamená, že pred jeho vykonaním by ho nebolo možné odmietnuť.“
+
 ## Citované v komentári
 
 - § 9 — [01-chapter.md](../01-chapter.md)
+- § 10 — [01-chapter.md](../01-chapter.md)

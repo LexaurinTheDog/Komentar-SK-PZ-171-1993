@@ -254,6 +254,13 @@ Toto ustanovenie definuje ďalší z prostriedkov operatívno-pátracej činnost
 
 Ustanovenie otvára štvrtý oddiel venovaný cele policajného zaistenia — zariadeniu na dočasné obmedzenie osobnej slobody, ktoré je jedným z najintenzívnejších zásahov do práva na osobnú slobodu podľa čl. 17 Ústavy, akým Policajný zbor disponuje. Odsek 1 viaže umiestnenie do cely na základný prípad — osobu zaistenú podľa § 19 (zaistenie ako samostatné oprávnenie upravené v predchádzajúcej kapitole komentára), zatiaľ čo odsek 2 rozširuje okruh osôb, ktoré možno do cely umiestniť, o ďalšie procesné situácie: zadržanie, zatknutie (vrátane na základe medzinárodného alebo európskeho zatýkacieho rozkazu, čo reflektuje cezhraničnú justičnú spoluprácu v rámci EÚ), obmedzenie osobnej slobody svedka na základe príkazu súdu, prevzatie osoby z väzby alebo výkonu trestu na vykonanie procesných úkonov, a napokon dodanie osoby do väzby alebo výkonu trestu. Spoločným menovateľom všetkých týchto kategórií je, že ide vždy o osoby, ktorých osobná sloboda už bola zákonným spôsobom obmedzená na základe iného právneho titulu (zaistenie, zadržanie, zatknutie, súdny príkaz, väzba, trest) — cela teda slúži ako dočasné, technicko-organizačné miesto výkonu tohto už existujúceho obmedzenia slobody, nie ako samostatný dôvod na obmedzenie slobody sui generis.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Tdo/58/2016](https://www.nsud.sk/data/att/bbd/593631.04a3f2.pdf) — 18. 8. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Tdo-58-2016.md)
+  > „Aj napriek vyššie popísanému pochybeniu príslušníkov PZ SR, ktorí obvineného na osobnej slobode obmedzili a do cely policajného zaistenia podľa § 42 ods. 2 písm. a/ zákona č. 171/1993 Z. z. umiestnili nezákonne, najvyšší súd (aj v kontexte nižšie uvedeného) konštatuje, že predmetným pochybením k zásadnému porušeniu práva na obhajobu, a tým naplneniu dovolacieho dôvodu podľa § 371 ods. 1 písm. c/ Tr. por. nedošlo.“
+  >
+  > „Inými slovami, najvyšší súd nezistil, že by v dôsledku niekoľko hodinového nezákonného pobytu v cele policajného zaistenia došlo k akémukoľvek obmedzeniu jeho práva na obhajobu. Tieto skutočnosti tiež nemajú nijaký vplyv na zákonnosť vykonaného dokazovania, a to tak v priebehu prípravného, ako aj súdneho konania.“
+
 ### § 43
 
 > (1) Pred umiestnením osoby do cely odoberie policajt, ktorý vykonáva ochranu cely, tejto osobe veci, ktorými by mohla ohroziť vlastný život alebo zdravie alebo život a zdravie inej osoby.
@@ -401,6 +408,11 @@ Ustanovenie otvára kľúčový piaty oddiel zákona, ktorý upravuje najintenz�
 > c) prekonal pasívny odpor poslanca Národnej rady Slovenskej republiky, ktorého má na základe pokynu predsedajúceho vyviesť z rokovacej sály.19a)
 
 Ustanovenie demonštruje princíp odstupňovanej intenzity v čistej podobe — rozlišuje medzi širším okruhom účelových dôvodov, pri ktorých možno použiť celú škálu hmatov, chvatov, úderov, kopov a prostriedkov na prekonanie odporu (odsek 1, viazaný spravidla na aktívny odpor alebo útok), a užším okruhom situácií, kde je prípustné použiť len najmiernejšie prostriedky — samotné hmaty a chvaty, výslovne viazané na pasívny odpor (odsek 2). Toto rozlíšenie medzi aktívnym odporom (fyzické napádanie, útočné konanie) a pasívnym odporom (napríklad zotrvanie na mieste, odmietnutie pohybu bez fyzického útoku) je jedným z najdôležitejších prejavov zásady primeranosti v celej úprave donucovacích prostriedkov — čím menej nebezpečné je správanie osoby, tým miernejší prostriedok smie policajt použiť. Zaujímavým prvkom je zaradenie prekonania odporu poslanca Národnej rady Slovenskej republiky, ktorého má policajt na pokyn predsedajúceho vyviesť z rokovacej sály (písmeno g) v odseku 1, písmeno c) v odseku 2) — ide o osobitný, ústavnoprávne citlivý prípad výkonu poriadkovej právomoci predsedajúceho schôdze Národnej rady, pri ktorom napriek poslaneckej imunite zákon výslovne umožňuje použitie primeraných donucovacích prostriedkov, opäť odstupňovane podľa intenzity kladeného odporu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Asan/10/2021](https://obcan.justice.sk/content/public/item/4b356a0e-ca4c-4c74-8a11-de85f94b3b95) — 26. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Asan-10-2021.md)
+  > „Kasačný súd sa stotožňuje s právnym posúdením veci správnym súdom … počas služobného zákroku nekládli aktívny odpor ani sa nesprávali voči sťažovateľovi ani druhému členovi hliadky nebezpečne, čiže kvôli ich správaniu nebolo naliehavo potrebné zaistiť bezpečnosť inej alebo vlastnej osoby pred útokom, zabrániť výtržnosti, ruvačke, úmyselnému poškodzovaniu majetku alebo inému hrubému správaniu.“
 
 ### § 52
 
