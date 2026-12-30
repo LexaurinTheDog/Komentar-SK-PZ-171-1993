@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [171/1993 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/1993/171/)
 
-Vyťažených bolo 20 judikatúrnych téz z 16 miestnych rozhodnutí.
+Vyťažených bolo 24 judikatúrnych téz z 20 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -32,22 +32,15 @@ Vyťažených bolo 20 judikatúrnych téz z 16 miestnych rozhodnutí.
   >
   > „Riadenie v zmysle § 6 zákona č. 171/1993 Z. z. o Policajnom zbore ani riadiace vzťahy v rámci ministerstva vnútra sa netýkajú trestno-procesných vzťahov, upravených Trestným poriadkom, v rámci ktorých ide o vzťah vyšetrovateľa a prokurátora (§ 230 a iné Trestného poriadku).“
 
-### [§ 8](01-chapter.md)
+### [§ 15](01-chapter.md)
 
-- *NSS SR* [6Ssk/71/2021](judikatura/NSS-SR-6Ssk-71-2021.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 10. 5. 2023, rozsudok, citovaná pasáž
-  > „Rovnako aj k poukazu žalobcu na pochybenie spočívajúce v jeho nedostatočnom poučení v intenciách § 8 ods. 2, respektíve § 17 ods. 6 zákona č. 171/1993 Z. z. nemožno priznať zásadnejšiu relevanciu, nakoľko (odhliadnuc od charakteru konania vo veci faktického zadržania vodičského preukazu) žalobcovi v postavení podozrivého zo spáchania priestupku na úseku bezpečnosti a plynulosti cestnej premávky s ohľadom na všetky okolnosti museli byť zrejmé dôvody, na základe ktorých príslušný orgán pristúpil k takémuto faktickému úkonu“
+- *NS SR* [7Usam/1/2017](judikatura/NS-SR-7Usam-1-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/2bdeb4e0-aef4-4689-b777-796dc100a365)) — 8. 11. 2018, uznesenie, citovaná pasáž
+  > „najvyšší súd nakoniec uvádza, že zákon č. 564/1991 Zb. výkon činnosti príslušníka obecnej polície v civilnom odeve v žiadnom zo svojich ustanovení navyše ani neupravuje, a teda zákonodarca s takouto možnosťou ani nepočíta. Pokiaľ by mal zákonodarca v úmysle možnosť výkonu činnosti príslušníka obecnej polície v civilnom odeve upraviť, bola by táto možnosť explicitne upravená priamo v zákone, rovnako ako to zákonodarca urobil napríklad v § 15 zákona č. 171/1993 Z.z. o Policajnom zbore v znení neskorších predpisov, eventuálne v § 11 zákona č. 4/2001 Z.z. o Zbore väzenskej a justičnej stráže v znení neskorších predpisov.“
 
-### [§ 10](01-chapter.md)
+### [§ 29](01-chapter.md)
 
-- *NSS SR* [4Stk/5/2021](judikatura/NSS-SR-4Stk-5-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/9b1f8774-01a0-4426-aa80-993b1cee7e09)) — 28. 6. 2022, rozsudok, citovaná pasáž
-  > „Kasačný súd má za preukázané, že sťažovateľ bol vyslaný k uskutočneniu služobného zákroku, ktorý však z dôvodov zakladajúcich jeho disciplinárnu zodpovednosť, nevykonal.“
-  >
-  > „Takýto výklad pojmu „služobný zákrok“ indikuje, paradoxne, aj § 10 ods. 1 písm. d/ zákona č. 171/1993 Z.z. … ktoré ustanovenie upravuje možnosť odmietnuť vykonanie služobného zákroku. Ak by mal platiť výklad prezentovaný sťažovateľom v kasačnej sťažnosti, potom by vlastne neexistovala na strane príslušníka PZ (a teda ani na strane sťažovateľa) možnosť odmietnuť vykonanie služobného zákroku. Podľa výkladu sťažovateľa je služobný zákrok služobným zákrokom až jeho dokonaním, resp. vykonaním, čo znamená, že pred jeho vykonaním by ho nebolo možné odmietnuť.“
-
-### [§ 19](01-chapter.md)
-
-- *NS SR* [3Sžo/5/2016](judikatura/NS-SR-3Sžo-5-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/dfa78dca-c0b7-4bde-bec5-d56bf0e4f002)) — 20. 9. 2017, rozsudok, citovaná pasáž
-  > „Zaistenie osoby je úkon, ktorému nepredchádza dokazovanie v správnom konaní, ale faktický stav. Právnou povahou ide o predbežné opatrenie. Tu prevažuje materiálna stránka existencie dôvodu zaistenia osoby nad formálnou. Vhodnou pomôckou pri preskúmaní zákonnosti zaistenia osoby bol obrazový záznam, z ktorého v danom prípade najvyšší súd nezistil žiadne pochybenie zo strany zasahujúcich zložiek.“
+- *NS SR* [1Tdo/40/2020](judikatura/NS-SR-1Tdo-40-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/a93b5b58-8e55-48d7-9265-1d2a92b54004)) — 8. 11. 2021, uznesenie, citovaná pasáž
+  > „Povahu záznamu o vysvetlení podľa § 203 ods. 1 písm. a) Trestného poriadku však nemá úradný záznam policajta o priebehu služobného zákroku (napr. § 29 ods. 6 zák. č. 171/1993 Z. z.), ktorý dokumentuje okolnosti a priebeh služobného zákroku.“
 
 ### [§ 38a](02-chapter.md)
 
@@ -61,10 +54,17 @@ Vyťažených bolo 20 judikatúrnych téz z 16 miestnych rozhodnutí.
   >
   > „Inými slovami, najvyšší súd nezistil, že by v dôsledku niekoľko hodinového nezákonného pobytu v cele policajného zaistenia došlo k akémukoľvek obmedzeniu jeho práva na obhajobu. Tieto skutočnosti tiež nemajú nijaký vplyv na zákonnosť vykonaného dokazovania, a to tak v priebehu prípravného, ako aj súdneho konania.“
 
-### [§ 51](02-chapter.md)
+### [§ 64](02-chapter.md)
 
-- *NSS SR* [8Asan/10/2021](judikatura/NSS-SR-8Asan-10-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/4b356a0e-ca4c-4c74-8a11-de85f94b3b95)) — 26. 5. 2026, rozsudok, citovaná pasáž
-  > „Kasačný súd sa stotožňuje s právnym posúdením veci správnym súdom … počas služobného zákroku nekládli aktívny odpor ani sa nesprávali voči sťažovateľovi ani druhému členovi hliadky nebezpečne, čiže kvôli ich správaniu nebolo naliehavo potrebné zaistiť bezpečnosť inej alebo vlastnej osoby pred útokom, zabrániť výtržnosti, ruvačke, úmyselnému poškodzovaniu majetku alebo inému hrubému správaniu.“
+- *NS SR* [7Sžk/14/2017](judikatura/NS-SR-7Sžk-14-2017.md) ([plný text](https://www.nsud.sk/data/att/943/532731.89557d.pdf)) — 12. 12. 2018, rozsudok, citovaná pasáž
+  > „Kasačný súd sa stotožnil s obsahom kasačnej sťažnosti žalobcu, že povinnosti uložené v § 64 ods. 1 zákona č. 171/1993 Z. z. si žalobca splnil a naplnil literu zákona. Nie je možné konštatovať, že by došlo k porušeniu zákonných povinností v súvislosti s nevyplnením vzoru tlačiva/formulára - ,,Hlásenie o použití donucovacieho prostriedku“, podľa vzoru.“
+  >
+  > „Nedostatočné a riadne nevyplnenie Hlásenia o službe a nevyplnenie Hlásenia o použití donucovacieho prostriedku v predznačenom formulári, môže byť hodnotené, podľa kasačného súdu, len ako porušenie podzákonných noriem, a to vzhľadom na obsah záznamu, vyhotoveného podľa § 18 ods. 3 zákona č. 171/1993 Z. z. a skutočnosť, že s obsahom tohto záznamu boli nadriadení žalobcu oboznámení. Z tohto dôvodu opomenutie vykonania povinných administratívnych činností bolo možné, podľa názoru kasačného súdu, hodnotiť len ako pochybenie pri realizácii administratívnych povinností, nie však ako porušenie povinnosti uloženej žalobcovi v § 64 ods. 1 zákona č. 171/1993 Z. z.“
+
+### [§ 73](04-chapter.md)
+
+- *NSS SR* [31D/3/2024](judikatura/NSS-SR-31D-3-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/4c2d47c7-c17a-4dca-847c-888f1ba7027a)) — 11. 6. 2024, rozhodnutie, citovaná pasáž
+  > „Podľa súdu však za daných okolností mala v záujme ochrany zdravia a života svojho a svojho zamestnanca o to viac opustiť tento priestor a ak to považovala za potrebné, požiadať postupom podľa cit. § 73 zákona č. 171/1993 Z. z. (teda písomne) o ochranu Policajný zbor.“
 
 ### [§ 80](04-chapter.md)
 
@@ -111,6 +111,11 @@ Vyťažených bolo 20 judikatúrnych téz z 16 miestnych rozhodnutí.
 - *NS SR* [1Sžd/36/2012](judikatura/NS-SR-1Sžd-36-2012.md) ([plný text](https://obcan.justice.sk/content/public/item/c25ca2ec-9df1-494e-b827-49f5c4e14fc4)) — 10. 12. 2013, rozsudok, citovaná pasáž
   > „Preto policajti v rámci svojej všeobecnej pôsobnosti (§ 2 ods. 1 zákona č. 171/1993 Z.z. o Policajnom zbore) boli oprávnení, ak by získané skutočnosti nasvedčovali napr. spáchaniu priestupku alebo zásahu do základných slobôd alebo ľudských práv, zastaviť vozidlo žalobcu (výkon štátnej moci obmedzujúci slobodu pohybu jednotlivca v zmysle § 23 zák. č. 171/1993 Z.z.), hoci toto bolo označené značkou CD, aby sa v rámci svojich oprávnení presvedčili, či je vozidlo vedené oprávnenou osobou, čo napríklad vodič dosvedčí predložením preukazu honorárneho konzula.“
 
+### [§ 19](01-chapter.md)
+
+- *NS SR* [3Sžo/5/2016](judikatura/NS-SR-3Sžo-5-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/dfa78dca-c0b7-4bde-bec5-d56bf0e4f002)) — 20. 9. 2017, rozsudok, citovaná pasáž
+  > „Zaistenie osoby je úkon, ktorému nepredchádza dokazovanie v správnom konaní, ale faktický stav. Právnou povahou ide o predbežné opatrenie. Tu prevažuje materiálna stránka existencie dôvodu zaistenia osoby nad formálnou. Vhodnou pomôckou pri preskúmaní zákonnosti zaistenia osoby bol obrazový záznam, z ktorého v danom prípade najvyšší súd nezistil žiadne pochybenie zo strany zasahujúcich zložiek.“
+
 ### [§ 39](02-chapter.md)
 
 - *NS SR* [4Tdo/54/2018](judikatura/NS-SR-4Tdo-54-2018.md) ([plný text](https://www.nsud.sk/data/att/ef1/521673.874ef0.pdf)) — 13. 8. 2019, uznesenie, citovaná pasáž
@@ -125,3 +130,20 @@ Vyťažených bolo 20 judikatúrnych téz z 16 miestnych rozhodnutí.
 
 - *NSS SR* [8Asan/10/2021](judikatura/NSS-SR-8Asan-10-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/4b356a0e-ca4c-4c74-8a11-de85f94b3b95)) — 26. 5. 2026, rozsudok, citovaná pasáž
   > „Skutočnosť, že sťažovateľ mohol totožnosť oboch svedkýň zistiť aj bez ich predvedenia, neguje dôvodnosť použitia pút. Použitie pút bolo neadekvátne najmä vzhľadom na skutočnosť, že pri predmetnom služobnom zákroku svedkyne nekládli aktívny odpor ani nenapádali sťažovateľa alebo iné osoby, ani nepoškodzovali majetok. Navyše ich sťažovateľ predtým ani márne nevyzýval, aby od prípadného protiprávneho konania upustili, čo je nevyhnutnou podmienkou na to, aby policajt mohol využiť oprávnenie použiť pri služobnom zákroku voči určitej osobe putá“
+
+### [§ 8](01-chapter.md)
+
+- *NSS SR* [6Ssk/71/2021](judikatura/NSS-SR-6Ssk-71-2021.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 10. 5. 2023, rozsudok, citovaná pasáž
+  > „Rovnako aj k poukazu žalobcu na pochybenie spočívajúce v jeho nedostatočnom poučení v intenciách § 8 ods. 2, respektíve § 17 ods. 6 zákona č. 171/1993 Z. z. nemožno priznať zásadnejšiu relevanciu, nakoľko (odhliadnuc od charakteru konania vo veci faktického zadržania vodičského preukazu) žalobcovi v postavení podozrivého zo spáchania priestupku na úseku bezpečnosti a plynulosti cestnej premávky s ohľadom na všetky okolnosti museli byť zrejmé dôvody, na základe ktorých príslušný orgán pristúpil k takémuto faktickému úkonu“
+
+### [§ 51](02-chapter.md)
+
+- *NSS SR* [8Asan/10/2021](judikatura/NSS-SR-8Asan-10-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/4b356a0e-ca4c-4c74-8a11-de85f94b3b95)) — 26. 5. 2026, rozsudok, citovaná pasáž
+  > „Kasačný súd sa stotožňuje s právnym posúdením veci správnym súdom … počas služobného zákroku nekládli aktívny odpor ani sa nesprávali voči sťažovateľovi ani druhému členovi hliadky nebezpečne, čiže kvôli ich správaniu nebolo naliehavo potrebné zaistiť bezpečnosť inej alebo vlastnej osoby pred útokom, zabrániť výtržnosti, ruvačke, úmyselnému poškodzovaniu majetku alebo inému hrubému správaniu.“
+
+### [§ 10](01-chapter.md)
+
+- *NSS SR* [4Stk/5/2021](judikatura/NSS-SR-4Stk-5-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/9b1f8774-01a0-4426-aa80-993b1cee7e09)) — 28. 6. 2022, rozsudok, citovaná pasáž
+  > „Kasačný súd má za preukázané, že sťažovateľ bol vyslaný k uskutočneniu služobného zákroku, ktorý však z dôvodov zakladajúcich jeho disciplinárnu zodpovednosť, nevykonal.“
+  >
+  > „Takýto výklad pojmu „služobný zákrok“ indikuje, paradoxne, aj § 10 ods. 1 písm. d/ zákona č. 171/1993 Z.z. … ktoré ustanovenie upravuje možnosť odmietnuť vykonanie služobného zákroku. Ak by mal platiť výklad prezentovaný sťažovateľom v kasačnej sťažnosti, potom by vlastne neexistovala na strane príslušníka PZ (a teda ani na strane sťažovateľa) možnosť odmietnuť vykonanie služobného zákroku. Podľa výkladu sťažovateľa je služobný zákrok služobným zákrokom až jeho dokonaním, resp. vykonaním, čo znamená, že pred jeho vykonaním by ho nebolo možné odmietnuť.“

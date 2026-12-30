@@ -70,6 +70,12 @@ Ustanovenie zakotvuje subsidiárnu súčinnosť služby finančnej polície Poli
 
 Ustanovenie rieši ochranu osôb, ktoré pri výkone verejnoprávneho poverenia (výkon súdneho alebo iného rozhodnutia) čelia reálnemu ohrozeniu života alebo zdravia — typicky súdnych exekútorov, správcov konkurznej podstaty a predbežných správcov. Odsek 1 viaže poskytnutie ochrany na kumulatívne splnenie dvoch podmienok — objektívnu nemožnosť vykonať rozhodnutie z dôvodu ohrozenia a písomnú žiadosť oprávneného subjektu — čím sa vylučuje svojvoľné alebo preventívne požadovanie policajnej asistencie bez konkrétneho podnetu. Odsek 2 tieto podmienky konkretizuje alternatívne — buď už došlo k zmareniu výkonu rozhodnutia (napríklad fyzickým odporom povinného), alebo z okolností prípadu vyplýva odôvodnená obava budúceho ohrozenia, čo umožňuje preventívne zabezpečenie ochrany ešte pred samotným incidentom. Odsek 3 upravuje samostatný inštitút súvisiaci s domácim násilím — na žiadosť osoby ohrozenej vykázanou osobou podľa § 27a útvar Policajného zboru kontroluje dodržiavanie obmedzenia uloženého neodkladným opatrením súdu podľa Civilného sporového poriadku (ide o civilnoprávny inštitút ochrany pred domácim násilím, odlišný od policajného vykázania podľa § 27a, hoci s ním vecne súvisiaci); o vykonanej kontrole útvar bezodkladne informuje súd, ktorý o opatrení rozhodol, čím sa zabezpečuje spätná väzba súdu potrebná na prípadné ďalšie procesné kroky (napríklad výkon rozhodnutia pre nerešpektovanie opatrenia). Toto ustanovenie tak posilňuje reálnu vymožiteľnosť súdnej ochrany obetí domáceho násilia prostredníctvom operatívnej kapacity polície v teréne.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/3/2024](https://obcan.justice.sk/content/public/item/4c2d47c7-c17a-4dca-847c-888f1ba7027a) — 11. 6. 2024, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-3-2024.md)
+  > „Podľa súdu však za daných okolností mala v záujme ochrany zdravia a života svojho a svojho zamestnanca o to viac opustiť tento priestor a ak to považovala za potrebné, požiadať postupom podľa cit. § 73 zákona č. 171/1993 Z. z. (teda písomne) o ochranu Policajný zbor.“
+  *Poznámka:* Disciplinárne konanie proti súdnemu exekútorovi.
+
 ### § 74
 
 > (1) Ak nie je obec schopná zabezpečiť verejný poriadok v obci vlastnými silami a prostriedkami, môže požiadať o pomoc útvar Policajného zboru. Útvar Policajného zboru je povinný v rozsahu svojej pôsobnosti túto pomoc poskytnúť.
