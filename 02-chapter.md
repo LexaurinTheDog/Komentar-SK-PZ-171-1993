@@ -133,6 +133,10 @@ Ustanovenie zavádza legálnu definíciu operatívno-pátracej činnosti ako kom
 - *NS SR* [3Sži/19/2013](https://www.nsud.sk/data/att/6f6/621876.ad6a70.pdf) — 25. 11. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sži-19-2013.md)
   > „Informácia žiadaná žalobcom podľa zákona o slobode informácií v tomto prípade je operatívny spis Úradu boja proti korupcii. Okrem toho, že ide o systém utajených opatrení podľa § 38a zákona č. 171/1993 Z.z., poskytnutie požadovaných informácií by s ohľadom na ustanovenie § 14 ods. 2 zákona č. 211/2000 Z.z. prekročilo rámec povinností ustanovený zákonom povinnej osobe sprístupňovať informácie.“
 
+**Poznatky o mieste zákroku a označenie ustanovenia.** Na námietku, že chýbal záznam o operatívno-pátracej činnosti pred zásahom, Najvyšší súd poukázal na utajený spôsob získavania poznatkov o miestach súvisiacich s drogami. Vychádzal aj z výpovedí policajtov o lokalite a z úradného záznamu o správaní osoby. V odôvodnení je definícia označená ako § 38 ods. 1 a 2. V znení zákona účinnom 9. septembra 2014 je uvedená v § 38a ods. 1 a 2.
+
+*NS SR, uznesenie zo dňa 26. 6. 2019, [4Tdo/26/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=130380), ECLI:SK:NSSR:2019:2315010074.1.*
+
 ### § 39
 
 > Prostriedky operatívno-pátracej činnosti
@@ -378,6 +382,10 @@ Ustanovenie zavádza flexibilnejšiu alternatívu k cele — tzv. určený pries
 > (4) O tom, ktorý z donucovacích prostriedkov policajt použije, rozhoduje podľa konkrétnej situácie tak, aby dosiahol účel sledovaný služobným zákrokom a použitý donucovací prostriedok a intenzita jeho použitia neboli zjavne neprimerané nebezpečnosti útoku.
 
 Ustanovenie otvára kľúčový piaty oddiel zákona, ktorý upravuje najintenzívnejšiu formu zásahu policajta do telesnej integrity a v krajnom prípade aj života osoby — použitie donucovacích prostriedkov. Odsek 1 poskytuje taxatívny výpočet donucovacích prostriedkov, od najmenej invazívnych (hmaty a chvaty) cez mechanické prostriedky obmedzenia pohybu (putá, spútavací opasok, spútavacie popruhy) až po najintenzívnejšie prostriedky spôsobilé ohroziť život (úder strelnou zbraňou, zbraň) — táto stupňovitá štruktúra nie je náhodná, ale zodpovedá zásade odstupňovanej intenzity zásahu, ktorá je rozvinutá v nasledujúcich ustanoveniach (§ 51 až § 62), z ktorých každé upravuje podmienky použitia konkrétneho donucovacieho prostriedku alebo skupiny prostriedkov. Odsek 2 spresňuje neurčitú kategóriu „prostriedkov na prekonanie odporu a odvrátenie útoku" z písmena b) o konkrétny výpočet (obušky, obranné tyče, obranné štíty, slzotvorné prostriedky, elektrické paralyzátory). Kľúčovými, prierezovo platnými zárukami sú odseky 3 a 4. Odsek 3 zakotvuje zásadu predchádzajúcej výzvy a výstrahy — donucovací prostriedok nemožno spravidla použiť bez toho, aby osoba dostala príležitosť upustiť od protiprávneho konania a bola upozornená na hroziaci zásah; výnimka je prípustná len v presne vymedzených naliehavých situáciách (napadnutie policajta, bezprostredné ohrozenie života alebo zdravia inej osoby, vec neznesúca odklad, alebo iné brániace okolnosti). Odsek 4 potom formuluje samotné jadro zásady primeranosti (proporcionality) v policajnom práve — voľba konkrétneho donucovacieho prostriedku a intenzita jeho použitia nesmú byť zjavne neprimerané nebezpečnosti útoku; ide o kritérium, ktoré sa uplatňuje pri každom jednotlivom použití donucovacieho prostriedku a ktoré je následne skúmané pri kontrole zákonnosti zákroku podľa § 64.
+
+**Preukázanie výzvy a výstrahy (§ 50 ods. 3).** Obvinený poprel upozornenie na možnosť použitia donucovacích prostriedkov. Najvyšší súd vychádzal z výpovedí oboch policajtov v prípravnom konaní aj na hlavnom pojednávaní. Podľa nich mala osoba prestať búchať po kapote a odtláčať sa od vozidla a bola upozornená na následok neuposlúchnutia. Súd vychádzal zo splnenia povinnosti. Nepotreboval preto rozhodovať, či by od výzvy a výstrahy bolo možné upustiť.
+
+*NS SR, uznesenie zo dňa 17. 5. 2017, [3Tdo/2/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=146531), ECLI:SK:NSSR:2017:3714010234.1.*
 
 ### § 51
 
