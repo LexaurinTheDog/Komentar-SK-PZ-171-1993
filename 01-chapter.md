@@ -161,6 +161,14 @@ Ustanovenie zakotvuje základnú povinnosť policajta konať — vykonať služo
   >
   > „Takýto úkon teda nepochybne zahŕňa - okrem iných napr. obmedzenie slobody pohybu osôb nachádzajúcich sa v predmetnom člne, čím má kasačný … súd za preukázané, že úkon, ktorý mal sťažovateľ vykonať, spĺňa zákonné vymedzenie pojmu „služobný zákrok“ podľa § 9 ods. 3 zákona č. 171/1993 Z.z.“
 
+**Na čom sa zakladalo dôvodné podozrenie.** Najvyšší súd hodnotil spoločne poznatky o mieste, kde sa stretávali užívatelia drog, správanie osoby, ktorá sa pri pohľade na hliadku zľakla a rýchlo si niečo vložila do vrecka košele, aj jej predchádzajúce odsúdenia. Záver o zákonnom dôvode zákroku z 9. septembra 2014 oprel o tieto okolnosti v súhrne. Dobrovoľnosť následného vydania predmetov preveril osobitne podľa zápisníc.
+
+*NS SR, uznesenie zo dňa 26. 6. 2019, [4Tdo/26/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=130380), ECLI:SK:NSSR:2019:2315010074.1.*
+
+**Oprávnenosť zákroku pri aktívnom odpore.** Pri posudzovaní trestnoprávnej ochrany policajtov Najvyšší súd vychádzal z účelu výzvy na predvedenie a z opakovaného neuposlúchnutia spojeného s aktívnym odporom. Zákrok považoval za oprávnený. Konanie o priestupku, pri ktorého objasňovaní hliadka postupovala, odlíšil od trestného konania pre následný fyzický útok na policajtov.
+
+*NS SR, uznesenie zo dňa 17. 5. 2017, [3Tdo/2/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=146531), ECLI:SK:NSSR:2017:3714010234.1.*
+
 ### § 10
 
 > (1) Policajt nie je povinný vykonať služobný zákrok, ak
@@ -267,6 +275,10 @@ Ustanovenie uzatvára oddiel o preukazovaní príslušnosti praktickým, ale dô
 
 Ustanovenie otvára druhý oddiel tretej hlavy zákona venovaný konkrétnym oprávneniam policajta a upravuje prvé a z hľadiska praxe najčastejšie z nich — oprávnenie požadovať vysvetlenie. Ide o nástroj predbežného objasňovania skutočností slúžiaci k odhaleniu trestných činov, priestupkov aj iných správnych deliktov, k zisteniu páchateľa a k pátraniu po hľadaných alebo nezvestných osobách a veciach — teda o typický operatívny (nie ešte procesný v úzkom zmysle) úkon predchádzajúci prípadnému začatiu trestného konania alebo priestupkového konania. Odsek 2 posilňuje účinnosť tohto oprávnenia možnosťou predvedenia osoby, ktorá bez dostatočného ospravedlnenia alebo bez závažných dôvodov nevyhovie výzve — ide o zásah do osobnej slobody, ktorý musí byť dokumentovaný úradným záznamom (odsek 2) a vykonaný promptne (odsek 3 vyžaduje bezodkladné spísanie záznamu ihneď po predvedení). Odseky 4 a 5 upravujú výnimky z povinnosti podať vysvetlenie — ide o ochranu proti sebaobviňovaniu (nemo tenetur se ipsum accusare) a proti obviňovaniu blízkej osoby, ako aj o rešpektovanie osobitných povinností mlčanlivosti (spovedné tajomstvo, iná zákonom uznaná mlčanlivosť, napríklad advokátske alebo lekárske tajomstvo). Tieto výnimky odrážajú ústavne zaručené právo nevypovedať vo vlastný neprospech a rešpekt k profesijným a náboženským tajomstvám, ktoré prevažujú nad záujmom na objasnení veci. Odsek 6 ukladá poučovaciu povinnosť o týchto výnimkách, čo je konkretizácia všeobecnej poučovacej povinnosti podľa § 8 ods. 2. Odsek 7 upravuje ďalší osud predvedenej osoby — buď jej odovzdanie príslušnému orgánu, alebo bezodkladné prepustenie, čím sa zabraňuje neprimerane dlhému obmedzeniu osobnej slobody bez právneho dôvodu. Odseky 8 a 9 napokon zakotvujú nárok na náhradu nutných výdavkov a ušlého zárobku pre osobu, ktorá sa dobrovoľne dostavila na výzvu, s výnimkou prípadu, keď sa dostavila vo vlastnom záujme alebo v dôsledku vlastného protiprávneho konania, pričom tento nárok zaniká prekluzívnou osemdňovou lehotou.
 
+**Účel predvedenia podľa dovolacieho súdu.** Najvyšší súd spojil výzvu s objasňovaním priestupku a postup hliadky s § 17 ods. 1 a 2. Pri čítaní uznesenia treba odlíšiť odmietnutie zaplatiť pokutu od ďalšieho priebehu, v ktorom podľa súdu osoba odmietla podať vysvetlenie a ignorovala opakované výzvy. V znení účinnom 3. septembra 2013 odsek 2 viazal predvedenie na nevyhovenie výzve podľa odseku 1 bez dostatočného ospravedlnenia alebo bez závažných dôvodov. Krajský súd v Trenčíne v uznesení 2To/128/2014 z 3. novembra 2015 zdôraznil odmietnutie preukázať totožnosť a vychádzal z § 18 ods. 1 a 3. Obe odôvodnenia preto treba čítať oddelene podľa účelu predvedenia.
+
+*NS SR, uznesenie zo dňa 17. 5. 2017, [3Tdo/2/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=146531), ECLI:SK:NSSR:2017:3714010234.1.*
+
 ### § 17b
 
 > Oprávnenie na predvedenie osoby na základe dožiadania
@@ -306,6 +318,10 @@ Ustanovenie upravuje jedno z najčastejšie využívaných oprávnení polície 
   >
   > „Úlohy, ktoré plní Policajný zbor, sú vymenované v ustanovení § 2 ods. 1 zákona o Policajnom zbore. Výkonom oprávnenia policajta vyzvať osobu na preukázanie totožnosti sa zasahuje do jej základných práv a slobôd, teda sa jedná o služobný zákrok podľa ustanovenia § 9 ods. 3 zákona o Policajnom zbore.“
 
+**Účel predvedenia po odmietnutí preukázať totožnosť.** Pri námietke chýbajúceho poučenia o zákaze nútenia k priznaniu súd vychádzal z konkrétneho účelu úkonu podľa odseku 3. Polícia osobu predviedla na zistenie totožnosti, ktorú odmietla preukázať. Súd posúdil predvedenie ako zákonné a osobitne sa zaoberal následným výsluchom.
+
+*NS SR, uznesenie zo dňa 25. 10. 2017, [3Tdo/31/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142869), ECLI:SK:NSSR:2017:2315010210.1.*
+
 ### § 19
 
 > Oprávnenie na zaistenie osoby
@@ -333,6 +349,10 @@ Ustanovenie upravuje jedno z najzávažnejších oprávnení policajta z hľadis
 - *NS SR* [3Sžo/5/2016](https://obcan.justice.sk/content/public/item/dfa78dca-c0b7-4bde-bec5-d56bf0e4f002) — 20. 9. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžo-5-2016.md)
   > „Zaistenie osoby je úkon, ktorému nepredchádza dokazovanie v správnom konaní, ale faktický stav. Právnou povahou ide o predbežné opatrenie. Tu prevažuje materiálna stránka existencie dôvodu zaistenia osoby nad formálnou. Vhodnou pomôckou pri preskúmaní zákonnosti zaistenia osoby bol obrazový záznam, z ktorého v danom prípade najvyšší súd nezistil žiadne pochybenie zo strany zasahujúcich zložiek.“
   *Poznámka:* Rozhodnutie vychádza zo staršieho znenia, podľa ktorého útvar Policajného zboru o zaistení osoby vydával rozhodnutie v správnom konaní; podľa aktuálneho znenia policajt vydáva zaistenej osobe potvrdenie o zaistení.
+
+**Možnosť zaistenia a voľba iného oprávnenia.** Podľa Najvyššieho súdu polícia mohla postupovať podľa vtedajšieho odseku 1 písm. f) alebo využiť zadržanie podľa Trestného poriadku. V konkrétnej veci zvolila predvedenie na zistenie totožnosti podľa § 18 ods. 3. V tejto voľbe súd nezistil porušenie práv obvineného.
+
+*NS SR, uznesenie zo dňa 25. 10. 2017, [3Tdo/31/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142869), ECLI:SK:NSSR:2017:2315010210.1.*
 
 ### § 20
 
@@ -401,6 +421,10 @@ Ustanovenie upravuje oprávnenie odňať zbraň, ktoré úzko nadväzuje na šir
 
 - *NS SR* [4Tdo/26/2019](https://www.nsud.sk/data/att/c15/523213.030870.pdf) — 26. 6. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Tdo-26-2019.md)
   > „Ustanovenia o oprávneniach policajta pri výkone služobnej činnosti, kam patrí i namietané dotknuté oprávnenie podľa § 22 ods. 1 zákona č. 171/1993 Z. z. o Policajnom zbore totiž nemajú hmotnoprávnu povahu. Nesprávny procesný postup súdu pri vykonávaní dôkazov môže byť dovolacím dôvodom v zmysle § 371 ods. 1 písm. g) Trestného poriadku len vtedy, ak má, resp. mal negatívny dopad na práva obvineného.“
+
+**Bezpečnostná prehliadka pri služobnom zákroku.** Pri námietke proti postupu policajtov súd upozornil na rozdiel medzi oprávnením podľa odseku 1 a osobnou prehliadkou podľa § 102 ods. 1 Trestného poriadku. Zo spisového materiálu podľa neho nevyplynulo, že by sa uskutočnila osobná prehliadka v trestnom konaní.
+
+*NS SR, uznesenie zo dňa 25. 10. 2017, [3Tdo/31/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142869), ECLI:SK:NSSR:2017:2315010210.1.*
 
 ### § 23
 
@@ -517,3 +541,7 @@ Posledné ustanovenie tejto kapitoly upravuje jeden z najintenzívnejších zás
 
 - *NS SR* [1Tdo/40/2020](https://obcan.justice.sk/content/public/item/a93b5b58-8e55-48d7-9265-1d2a92b54004) — 8. 11. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Tdo-40-2020.md)
   > „Povahu záznamu o vysvetlení podľa § 203 ods. 1 písm. a) Trestného poriadku však nemá úradný záznam policajta o priebehu služobného zákroku (napr. § 29 ods. 6 zák. č. 171/1993 Z. z.), ktorý dokumentuje okolnosti a priebeh služobného zákroku.“
+
+**Úradný záznam o otvorení bytu ako príklad dokumentovania zákroku.** Najvyšší súd použil záznam podľa odseku 6 ako príklad dokumentácie vlastného služobného zákroku pri odlíšení od záznamu o vysvetlení podľa § 203 ods. 1 písm. a) Trestného poriadku. Riešil prípustnosť výsluchu policajtov o priebehu domovej prehliadky, ktorý sami vnímali. Oprávnenie otvoriť byt podľa odsekov 1 a 2 v tejto veci neposudzoval.
+
+*NS SR, uznesenie zo dňa 20. 11. 2019, [3Tdo/37/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128585), ECLI:SK:NSSR:2019:4415010348.1.*

@@ -279,6 +279,10 @@ Ustanovenie zakotvuje povinnosť mlčanlivosti ako kľúčový nástroj ochrany 
   >
   > „Teda len to, že svedok nie je následne od tejto povinnosti oslobodený podľa § 80 ods. 3 zákona o Policajnom zbore, ako tomu bolo aj v tejto veci … a na určité otázky odmietne s poukazom na túto povinnosť odpovedať, nediskvalifikuje jeho výpoveď ako celok, osobitne, ak vypovedá o tom, čo sa dozvedel ešte skôr, než kontaktoval políciu.“
 
+**Mlčanlivosť pri výsluchu zakročujúceho policajta.** Najvyšší súd rozlíšil ochranu dôverných informácií pred nepovolanou osobou a výpoveď o priebehu zákroku v trestnom konaní. V tomto kontexte nepovažoval chýbajúce oslobodenie od mlčanlivosti za prekážku výsluchu policajta ako svedka. **Ďalší vývoj.** Ústavný súd SR nálezom III. ÚS 37/2022 zrušil uznesenie pre chybu pri preskúmaní trestu. V bode 25 však akceptoval vybavenie námietok o zákonnosti dôkazov.
+
+*NS SR, uznesenie zo dňa 17. 2. 2021, [3Tdo/13/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122895), ECLI:SK:NSSR:2021:2316010302.1.*
+
 ### § 81
 
 > Zákaz používať označenia „Policajný zbor“ a „Polícia“ a zákaz používať služobnú rovnošatu Policajného zboru
